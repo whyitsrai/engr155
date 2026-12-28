@@ -1,6 +1,16 @@
 ---
-title: "Rai's HMC Micro-Processor Design Class Portflio"
+title: "Rai's μP's Course Portfolio"
 ---
+
+In the fall of 2026 I took the Harvey Mudd [Microprocessor-Based Systems: Design and
+Applications](https://catalog.hmc.edu/content.php?catoid=28&navoid=1457) class. As a part of that
+course I maintained this portfolio which documents the work that I did. The two most relevant things
+to explore here are the [labs](labs/lab_overview.qmd) which I did by myself and the [final
+project](final_project/index.html) which I and my Friend Natalie ([portfolio
+link](https://natalieko2024.github.io/E155-Portfolio/)) did together. We are both very proud of this
+project, and I would appreciate it if you took a look.
+
+## Original index page:
 
 ![The conductor called "all aboard" in the middle of me taking this photo](media/rai.jpeg)
 
@@ -21,10 +31,10 @@ and react readily to it. I love working with horses.
 ![A friend of mine introduced me to Chuck… I miss him](media/chuck.jpeg)
 :::
 
-## This Site
+### This Site
 - [My Github repository for this class](https://github.com/whyitsrai/engr155/)
 
-### Links pertaining to Engr155
+#### Links pertaining to Engr155
 - [Course Website](https://hmc-e155.github.io/)
 - [Course Github repository](https://github.com/HMC-E155/hmc-e155/)
 - [STM32L432KC Datasheet](https://hmc-e155.github.io/assets/doc/ds11451-stm32l432kc.pdf)

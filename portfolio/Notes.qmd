@@ -194,3 +194,160 @@ Guest Speaker [Nathan Johnes](https://www.linkedin.com/in/nathancharlesjones/)
 - Basically, don't be original if you are able to avoid it
 - Write down what you do. Take breaks to clean head
 - Changelog for commits
+
+
+# 2026-11-24
+Jobs in the Silicon Industry
+
+## Roles
+- Almost all of Design is sitting in front of the computer
+    - Usually, designers will not be doing the testing
+    - For chips, almost all of the design is simulated
+    - Hard time with bachelors (but clinic looks good)
+        - a role called just "electrical engineer" has some design and will accept a bachelors often
+- Applications engineers
+    - Write the datasheet
+    - Design the devboard
+    - External: customer support (if they need someone technical)
+        - "Can be a really cool role"
+    - happy for bachelors stuff
+- Test engineers
+    - specialist houses do those
+    - Test stuff in volume
+    - Designing the board and the tester and such
+    - Bachelors accepted, but very specialized role
+    - Perhaps there is a "low ceiling", but Prof. Spencer says that it is a fine place to land
+- Sales
+    - Can be very technical: what sets your product apart from other people
+    - Some will even do mock-ups "this is what it will look like in your product"
+    - Bachelor accessible
+- Integration
+    - Often in consumer electronics and aerospace
+    - Sticks all of the systems together
+    - Very bench-forward
+    - Maybe bachelor accessible
+- Packaging
+    - Often goes to ME
+    - Sometimes bachelor
+
+## Functions
+Around 20 people per group
+
+- Product Engineers
+    - Things that the company sells
+    - Often incremental improvements
+    - More conservative as there is a lot of money on the line
+        - Reliability is important
+    - Most of engineering work
+    - Cadence: 1 year per thing
+- R&D
+    - What are the next products going to be
+    - Cadence: Less than 5 years
+    - Fun, some trade-offs
+    - Not at all bachelors accessible
+    - Maybe masters accessible
+- Support
+    - Maintaining an internal CAD tool for example
+    - Bachelors accessible
+- Rotations
+    - Only interesting to new grads
+    - Do multiple things
+    - More rare now
+    - Fast-track to management
+    - Often interesting to Mudders
+
+## Size
+- Startup
+    - Less than 50
+    - You wear many hats
+    - Good for your 20's
+    - Erratic hours
+    - Quick Promotions
+    - Great place for mudders to land
+- Stable
+    - Pretty safe once you have a job
+        - Replacement is expensive
+        - Less bean counters
+- Corporate
+    - 1000+
+    - Will have a salary
+    - Bureaucracy (sad)
+    - Have really good IT (time is money)
+    - Politics
+
+
+- One mudder who went the own repair house option
+    - Might reach out about this person for a job :P
+    - Custom board manufacturer
+
+## Digital-specific keywords
+- RTL Design
+    - SoC design sets you up for this
+- Physical Design
+    - Take RTL and move it into gates, turn that into chips
+- Mixed Signal
+- Signal Integrity
+    - Micro P's kinda prepares you for this
+    - RF teaches you this stuff
+- Design Verification
+    - Need to learn UVM
+    - Micro P's kinda prepares you for this
+- FPGA
+    - Micro P's prepares you for this: Mudd does it uniquely well
+    - Mudders usually go to aerospace and national labs
+    - Often at the bench (computer and such)
+- Embedded
+    - A micro p's engineer
+    - "Get all the digital stuff to work"
+    - Not super specific
+    - Often at the bench (computer and such)
+- Firmware
+    - Micro P's prepares you for this, but get better at C (not bare-metal)
+        - RTOS, HAL
+- Board Design
+    - Sets you up "okay"
+    - Jobs is often labelled "electrical engineer"
+    - Again a generalist role
+    - Sometimes hard-core board layout
+        - low ceiling, super specialized
+
+
+- Micro P's will get you into the industry (as will big e's)
+- RF is specialized, but we have relationships
+- If you like digital/micro p's, take SOC
+    - Really work on RTL
+
+- You can never have enough signal processing knowledge
+- AI is coming for us
+    - Going to be a weird 10 years
+    - But Mudd educations are especially good with it
+    - A lot of AI work is review, so Mudd fundamentals help
+    - For now, we can still climb enough before entry-level jobs go away
+
+# 2026-12-08
+Guest lecture by Ben Iten ('19)
+
+- This lecture uses a systems engineering lens
+- Think about the core problem (fucking E4 shit)
+    - Think about the problem before the solution
+- Refine problem again (how far should the drone go?)
+- **Verify the task you are doing is the right one**
+    - rabbit holes
+    - unless you want to be paid to hang out with dogs
+    - designing a whole board and getting it certified just for there to be a simpler solution
+- Quote for Prof. Spencer **Ugly and working is a lot better than pretty and brick**
+- Set yourself up for success
+- The systems engineering inverted pyramid
+    - Things are not linear: get to making something
+- "Sunshine is the enemy of engineers"
+    - light can excite electrons which is so "fun" for low voltages
+    - actually, just read the fine print
+- We should get PCB design experience
+- Hardware engineers do quite a bit of bench work
+    - be a bit cautious of verification engineering (ASIC, silicon)
+        - it is easy to be siloed here
+    - similar for test/harness engineering: enjoy with caution
+- There are still people somewhat resistant to adopting AI!!!!!
+    - not there yet with PCB or circuit design
+    - board level is a bit less AI-involved because of non-existent simulation tools
+        - manufacturers must agree, on sims, real world stuff

@@ -1,15 +1,17 @@
 project:
   type: website
+  pre-render:
+    - link_final_project_docs.ts
 
 website:
   title: "Rai's μP's Portfolio"
   favicon: media/favicon.jpg
+  open-graph: true
+  site-url: "https://whyitsrai.github.io/engr155/"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: blog.qmd
-        text: Blog
       - text: Labs
         menu:
           - text: "Overview"
@@ -21,6 +23,28 @@ website:
           - labs/lab5.qmd
           - labs/lab6.qmd
           - labs/lab7.qmd
+      - text: Final Project
+        menu:
+          - text: "Overview"
+            href: final_project/index.html
+          - text: "Technical Documentation"
+            href: final_project/documentation.html
+          - text: "FPGA Architecture"
+            href: final_project/fpga.html
+          - text: "MCU Architecture"
+            href: final_project/mcu.html
+          - text: "Results"
+            href: final_project/results.html
+          - text: "References"
+            href: final_project/references.html
+          - text: "Meet the Team"
+            href: final_project/about.html
+      - text: Other
+        menu:
+          - text: Blog
+            href: blog.qmd
+          - text: Class Notes
+            href: Notes.qmd
       - href: "https://hmc-e155.github.io/resources/"
         text: Class Resources
     right:
